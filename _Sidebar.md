@@ -1,6 +1,6 @@
 **WIKI**
 
-*[Home](https://github.com/Jenker/eShopOnWeb/wiki/TD-Home-WIKI)
+* [Home](https://github.com/Jenker/eShopOnWeb/wiki/TD-Home-WIKI)
 
 **Inhalt**
 
