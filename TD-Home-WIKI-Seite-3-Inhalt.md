@@ -1,0 +1,1 @@
+![](https://github.com/Jenker/eShopOnWeb/blob/main/.images/webapp-container-web.png)
